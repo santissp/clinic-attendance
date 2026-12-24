@@ -1,0 +1,5 @@
+session,capacity,registered,attended,unused_spots,attendance_pct
+Saturday morning,10,10,8,2,80.0
+Saturday afternoon,8,5,4,4,80.0
+Sunday morning,8,8,8,0,100.0
+Sunday afternoon,10,0,0,10,
